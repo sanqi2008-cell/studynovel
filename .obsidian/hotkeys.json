@@ -1,0 +1,7 @@
+[
+  {
+    "id": "editor:insert-template",
+    "modifiers": ["Mod", "Shift"],
+    "key": "T"
+  }
+]

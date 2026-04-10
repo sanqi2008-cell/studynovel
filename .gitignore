@@ -1,0 +1,12 @@
+# Obsidian 工作区配置（可选备份）
+.obsidian/workspace
+.obsidian/workspace-mobile.json
+.obsidian/workspace.json
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 临时文件
+*.tmp
+*.log
